@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldBox - God Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WorldBox - God Simulator</h1>
+            <div class="stats">
+                <span id="population">Population: 0</span>
+                <span id="time">Year: 0</span>
+                <span id="fps">FPS: 60</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="toolbar">
+                <div class="tool-section">
+                    <h3>Terrain</h3>
+                    <button class="tool-btn" data-tool="grass" title="Create grass">🌱 Grass</button>
+                    <button class="tool-btn" data-tool="water" title="Create water">💧 Water</button>
+                    <button class="tool-btn" data-tool="sand" title="Create sand">🏖️ Sand</button>
+                    <button class="tool-btn" data-tool="mountain" title="Create mountains">⛰️ Mountain</button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Life</h3>
+                    <button class="tool-btn" data-tool="human" title="Spawn humans">🧍 Human</button>
+                    <button class="tool-btn" data-tool="animal" title="Spawn animals">🐑 Animal</button>
+                    <button class="tool-btn" data-tool="tree" title="Plant trees">🌳 Tree</button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Powers</h3>
+                    <button class="tool-btn" data-tool="lightning" title="Strike with lightning">⚡ Lightning</button>
+                    <button class="tool-btn" data-tool="meteor" title="Summon meteor">☄️ Meteor</button>
+                    <button class="tool-btn" data-tool="heal" title="Heal creatures">💚 Heal</button>
+                    <button class="tool-btn" data-tool="bomb" title="Explosion">💣 Bomb</button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Controls</h3>
+                    <button class="tool-btn" id="pauseBtn">⏸️ Pause</button>
+                    <button class="tool-btn" id="speedBtn">⏩ Speed: 1x</button>
+                    <button class="tool-btn" id="clearBtn">🗑️ Clear</button>
+                    <button class="tool-btn" id="randomBtn">🎲 Random</button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Brush Size</h3>
+                    <input type="range" id="brushSize" min="1" max="5" value="2">
+                    <span id="brushSizeValue">2</span>
+                </div>
+            </div>
+
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+        </div>
+
+        <div class="info">
+            <p>Click and drag to use selected tool. Watch civilizations grow and interact!</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
